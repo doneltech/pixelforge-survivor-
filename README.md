@@ -6,7 +6,7 @@
 ## 🔗 Links
 
 - **Live URL:** *(https://magnificent-marzipan-664e04.netlify.app/)*
-- **GitHub:** *(paste GitHub repo URL here)*
+- **GitHub:** *(https://github.com/doneltech/pixelforge-survivor-)*
 
 ---
 
