@@ -1,0 +1,56 @@
+// ─── Variables ────────────────────────────────────────────────────────────────
+$color-bg:         #0a0e1a;
+$color-surface:    #111827;
+$color-border:     #1e2d45;
+$color-primary:    #00d4ff;
+$color-accent:     #ff4757;
+$color-warn:       #ffa502;
+$color-success:    #2ed573;
+$color-text:       #e8eaf0;
+$color-muted:      #6b7a99;
+
+$font-display: 'Courier New', 'Courier', monospace;
+$font-body:    system-ui, -apple-system, sans-serif;
+
+$radius-sm: 4px;
+$radius-md: 8px;
+$radius-lg: 16px;
+
+// ─── Mixins ───────────────────────────────────────────────────────────────────
+@mixin glow($color: $color-primary, $strength: 8px) {
+  box-shadow: 0 0 $strength rgba($color, 0.7),
+              0 0 ($strength * 2.5) rgba($color, 0.35),
+              inset 0 0 ($strength * 0.75) rgba($color, 0.15);
+}
+
+@mixin glow-text($color: $color-primary) {
+  text-shadow: 0 0 6px rgba($color, 0.9), 0 0 20px rgba($color, 0.5);
+}
+
+@mixin pixel-border($color: $color-border) {
+  border: 2px solid $color;
+  border-radius: $radius-sm;
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// ─── Reset / Base ─────────────────────────────────────────────────────────────
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 100%; height: 100%;
+  background: $color-bg;
+  color: $color-text;
+  font-family: $font-body;
+  overflow: hidden;
+  user-select: none;
+}
+
+#app {
+  width: 100%; height: 100%;
+  @include flex-center;
+}
